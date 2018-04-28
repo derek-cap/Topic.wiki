@@ -1,2 +1,2 @@
-### Something new is fetched:
+### Something new are fetched:
 * New Enough
